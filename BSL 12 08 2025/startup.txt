@@ -1,0 +1,28 @@
+sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+
+
+
+nano /home/pi/.config/lxsession/LXDE-pi/autostart
+
+
+@pcmanfm --desktop --profile LXDE-pi
+@/usr/bin/python /home/pi/MachineTrak.py
+
+ sudo apt-get install xscreensaver
+
+sudo apt-get update
+
+
+ sudo apt-get dist-upgrade
+
+sudo raspi-config
+
+
+
+
+
+
+
+sudo python Desktop/cycle/currentcheck.py
+
+
